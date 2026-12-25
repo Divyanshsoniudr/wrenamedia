@@ -8,7 +8,6 @@ import creamJar from '@/assets/photos/creamjar.jpg';
 import flatlay from '@/assets/photos/flatlay.jpg';
 import serumBottle from '@/assets/photos/skincare.jpg';
 import Closing from '@/components/Closing';
-import ScrollFix from '@/components/ScrollFix';
 import PickReason from '@/components/PickReason';
 import OrderFlow from '@/components/OrderFlow';
 import LeadForm from '@/components/LeadForm';
@@ -96,7 +95,6 @@ export default function HomePage() {
 </div>
 </figure>
 </div>
-<ScrollFix />
 </div>
 </section>
 {/* Ticker */}
