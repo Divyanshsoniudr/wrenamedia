@@ -13,7 +13,7 @@ export default function TermsPage() {
     <div className="pg-terms">
 <section className="wrap" style={{ paddingTop: '72px', paddingBottom: '24px' }}>
 <div className="legal-head">
-<div><h1 className="h h1" style={{ fontSize: '64px', lineHeight: '1.02' }}>Terms of service</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
+<div><h1 className="h h1" style={{ fontSize: 'clamp(40px, 11vw, 64px)', lineHeight: '1.02' }}>Terms of service</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
 <div className="short"><h2 className="h">The short version</h2><ul><li>The audit is free and you owe us nothing for it.</li><li>Paid work follows a written scope. Payment is 50% before work starts and 50% on release.</li><li>Once you have paid in full, the code and designs we made for your store are yours.</li><li>We can't promise a specific conversion figure, and we tell you so up front.</li></ul></div>
 </div>
 <div className="legal">

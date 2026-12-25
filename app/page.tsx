@@ -271,7 +271,7 @@ export default function HomePage() {
 </div>
 <p className="why__big"><b data-out="leave">9,820</b> of every <span data-out="visitors">10,000</span> visitors leave without buying.</p>
 <div className="calc__res">
-<p className="calc__fig"><b data-out="rev">$1,350</b><span>a month in orders you could be getting</span></p>
+<p className="calc__fig"><b data-out="rev">$1,350</b><span>in orders missed every month you wait</span></p>
 <p className="calc__sub">That is <b data-out="orders">30</b> more orders a month if conversion rose by just 0.3 points.</p>
 <div className="calc__act"><a className="btn" href="#audit">Find my lost orders</a><Link className="link" href="/store-check">Or take the 1-minute store check</Link></div>
 </div>

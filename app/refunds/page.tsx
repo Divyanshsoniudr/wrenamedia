@@ -13,7 +13,7 @@ export default function RefundsPage() {
     <div className="pg-refunds">
 <section className="wrap" style={{ paddingTop: '72px', paddingBottom: '24px' }}>
 <div className="legal-head">
-<div><h1 className="h h1" style={{ fontSize: '64px', lineHeight: '1.02' }}>Refund and cancellation policy</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
+<div><h1 className="h h1" style={{ fontSize: 'clamp(40px, 11vw, 64px)', lineHeight: '1.02' }}>Refund and cancellation policy</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
 <div className="short"><h2 className="h">The short version</h2><ul><li>The audit is free, so there is nothing to refund.</li><li>Cancel before work starts and your deposit comes back in full.</li><li>Cancel mid-project and you pay only for the work done to that date.</li><li>Bugs in what we built are fixed free for 30 days after release.</li></ul></div>
 </div>
 <div className="legal">

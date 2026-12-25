@@ -13,7 +13,7 @@ export default function PrivacyPage() {
     <div className="pg-privacy">
 <section className="wrap" style={{ paddingTop: '72px', paddingBottom: '24px' }}>
 <div className="legal-head">
-<div><h1 className="h h1" style={{ fontSize: '64px', lineHeight: '1.02' }}>Privacy policy</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
+<div><h1 className="h h1" style={{ fontSize: 'clamp(40px, 11vw, 64px)', lineHeight: '1.02' }}>Privacy policy</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
 <div className="short"><h2 className="h">The short version</h2><ul><li>We collect only what you type into our forms or send us by email.</li><li>We use it to reply to you and do the work you ask for. We never sell it or use it for ads.</li><li>We count visits with Umami, which uses no cookies and does not identify you.</li><li>To see, correct or delete your data, email divyansh@divyanshsoni.com.</li></ul></div>
 </div>
 <div className="legal">

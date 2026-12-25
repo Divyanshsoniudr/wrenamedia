@@ -11,7 +11,11 @@ export const metadata: Metadata = {
   // Set SITE_URL to the live domain before launch; used for canonical links and the sitemap.
   metadataBase: new URL(process.env.SITE_URL ?? 'http://localhost:3000'),
   title: { default: 'Wrena Media: Shopify conversion work', template: '%s | Wrena Media' },
+  description: 'Wrena Media finds where buyers leave your Shopify product pages and checkout, fixes one stop at a time, and measures each release.',
   icons: { icon: '/favicon.svg' },
+  // opengraph-image.png and twitter-image.png in app/ are picked up as the share preview on every page
+  openGraph: { type: 'website', siteName: 'Wrena Media', locale: 'en_US' },
+  twitter: { card: 'summary_large_image' },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {

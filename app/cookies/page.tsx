@@ -13,7 +13,7 @@ export default function CookiesPage() {
     <div className="pg-cookies">
 <section className="wrap" style={{ paddingTop: '72px', paddingBottom: '24px' }}>
 <div className="legal-head">
-<div><h1 className="h h1" style={{ fontSize: '64px', lineHeight: '1.02' }}>Cookie policy</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
+<div><h1 className="h h1" style={{ fontSize: 'clamp(40px, 11vw, 64px)', lineHeight: '1.02' }}>Cookie policy</h1><p className="body" style={{ marginTop: '20px' }}>Last updated 18 December 2026</p></div>
 <div className="short"><h2 className="h">The short version</h2><ul><li>This site sets no analytics, advertising or tracking cookies.</li><li>That's why there is no cookie banner: there is nothing optional to agree to.</li><li>If that ever changes, we will ask for your consent first.</li></ul></div>
 </div>
 <div className="legal">
