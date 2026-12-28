@@ -21,7 +21,7 @@ export default function ServicesPage() {
 <dl className="glance" aria-label="Wrena Media at a glance">
 <p className="glance__head">At a glance</p>
 <div><dt>Works on</dt><dd>Shopify stores only</dd></div>
-<div><dt>Who does the work</dt><dd>Divyansh Soni, founder</dd></div>
+<div><dt>Who does the work</dt><dd>The Wrena team, led by Divyansh Soni</dd></div>
 <div><dt>First step</dt><dd>Free written audit, within 48 hours</dd></div>
 <div><dt>A typical fix</dt><dd>Live within a week of approval</dd></div>
 <div><dt>Pricing</dt><dd>Fixed scope, quoted after the audit</dd></div>
@@ -84,7 +84,7 @@ export default function ServicesPage() {
 <div className="cmp-wrap">
 <table className="cmp">
 <thead><tr><th scope="col"><span className="sr-only">Compared on</span></th><th scope="col" className="us">Wrena Media</th><th scope="col">Marketplace freelancer</th><th scope="col">Large agency</th></tr></thead>
-<tbody><tr><th scope="row">Who does the work</th><td className="us" data-who="Wrena Media">The person you emailed</td><td data-who="Marketplace freelancer">Whoever takes the job</td><td data-who="Large agency">A team, via an account manager</td></tr><tr><th scope="row">Where it starts</th><td className="us" data-who="Wrena Media">A written audit, in 48 hours</td><td data-who="Marketplace freelancer">Your brief and a quote</td><td data-who="Large agency">Discovery and a proposal</td></tr><tr><th scope="row">How success is judged</th><td className="us" data-who="Wrena Media">Before and after numbers</td><td data-who="Marketplace freelancer">Task marked done</td><td data-who="Large agency">A monthly report</td></tr><tr><th scope="row">How it is priced</th><td className="us" data-who="Wrena Media">Fixed, quoted after the audit</td><td data-who="Marketplace freelancer">Hourly, often open-ended</td><td data-who="Large agency">Retainer, minimum term</td></tr></tbody>
+<tbody><tr><th scope="row">Who does the work</th><td className="us" data-who="Wrena Media">A team led by the person you emailed</td><td data-who="Marketplace freelancer">Whoever takes the job</td><td data-who="Large agency">A team, via an account manager</td></tr><tr><th scope="row">Where it starts</th><td className="us" data-who="Wrena Media">A written audit, in 48 hours</td><td data-who="Marketplace freelancer">Your brief and a quote</td><td data-who="Large agency">Discovery and a proposal</td></tr><tr><th scope="row">How success is judged</th><td className="us" data-who="Wrena Media">Before and after numbers</td><td data-who="Marketplace freelancer">Task marked done</td><td data-who="Large agency">A monthly report</td></tr><tr><th scope="row">How it is priced</th><td className="us" data-who="Wrena Media">Fixed, quoted after the audit</td><td data-who="Marketplace freelancer">Hourly, often open-ended</td><td data-who="Large agency">Retainer, minimum term</td></tr></tbody>
 </table>
 </div>
 </section>

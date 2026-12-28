@@ -22,14 +22,7 @@ export default function FreeAuditPage() {
 <li><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg>Arrives within 48 hours</li>
 <li><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg>No call needed</li>
 </ul>
-<div className="proof" aria-label="Recent results">
-<span className="proof__head">What audited stores went on to fix</span>
-<div className="proof__row">
-<div><b>+18%</b><span>add-to-cart<br />Saltwave Skincare</span></div>
-<div><b>+12%</b><span>checkout completion<br />Indigo Loom</span></div>
-<div><b>+9%</b><span>mobile conversion<br />Northpeak Gear</span></div>
-</div>
-</div>
+<p className="guarantee"><b>Our promise:</b> if the audit can&apos;t find 3 fixes worth making, we tell you so, and you have lost nothing.</p>
 </div>
 <LeadForm className="panel" id="audit-form">
 <input type="hidden" name="type" value="audit" />

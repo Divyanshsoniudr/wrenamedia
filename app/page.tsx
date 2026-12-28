@@ -27,28 +27,21 @@ export default function HomePage() {
 <div className="hero">
 <div>
 <p className="spartner spartner--hero"><svg className="spartner__logo" role="img" aria-label="Shopify" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304.2 86.75"><path d="M105.18 48.2c-2.62-1.42-4-2.61-4-4.26 0-2.09 1.86-3.43 4.78-3.43a17.13 17.13 0 016.42 1.42l2.39-7.32s-2.2-1.72-8.66-1.72c-9 0-15.24 5.15-15.24 12.4 0 4.11 2.91 7.25 6.79 9.49 3.14 1.79 4.26 3.06 4.26 4.93s-1.57 3.51-4.48 3.51A20.09 20.09 0 0189 61l-2.54 7.3a19.42 19.42 0 0010.16 2.54c9.26 0 15.91-4.56 15.91-12.78.04-4.4-3.32-7.54-7.35-9.86zm36.9-15.39c-4.56 0-8.14 2.17-10.91 5.46l-.15-.08 4-20.69h-10.35l-10 52.67H125l3.44-18c1.34-6.8 4.86-11 8.14-11 2.32 0 3.22 1.57 3.22 3.81a23.27 23.27 0 01-.45 4.56l-3.89 20.62h10.31l4-21.29a39 39 0 00.74-6.73c.01-5.82-3.05-9.33-8.43-9.33zm31.75 0c-12.4 0-20.62 11.21-20.62 23.69 0 8 4.93 14.41 14.2 14.41 12.17 0 20.39-10.9 20.39-23.68 0-7.39-4.33-14.42-13.97-14.42zM168.75 63c-3.51 0-5-3-5-6.73 0-5.9 3.06-15.54 8.66-15.54 3.66 0 4.86 3.14 4.86 6.2 0 6.35-3.06 16.07-8.52 16.07zm45.42-30.19c-6.95 0-10.9 6.13-10.9 6.13h-.15l.6-5.53h-9.12c-.45 3.74-1.27 9.41-2.09 13.67l-7.17 37.73h10.31l2.84-15.24h.22a12 12 0 006 1.34c12.1 0 20-12.4 20-24.95.07-6.96-2.99-13.15-10.54-13.15zm-9.86 30.33a6.58 6.58 0 01-4.25-1.49l1.71-9.65c1.2-6.42 4.56-10.68 8.15-10.68 3.13 0 4.11 2.91 4.11 5.68 0 6.65-4 16.13-9.72 16.13zM239.5 18a5.88 5.88 0 00-5.9 5.86V24c0 3.06 1.94 5.15 4.86 5.15h.15a5.82 5.82 0 006-5.58v-.42A4.91 4.91 0 00240 18zm-14.42 52.17h10.31l7.03-36.54h-10.39l-6.95 36.54zm43.56-36.61h-7.18l.38-1.72c.6-3.51 2.69-6.65 6.12-6.65a10.49 10.49 0 013.29.53l2-8.07a13.54 13.54 0 00-5.6-.9 15.29 15.29 0 00-10.09 3.44c-3.51 3-5.15 7.32-6 11.65l-.3 1.72h-4.78L245 41.33h4.78l-5.45 28.84h10.31l5.45-28.84h7.1zm24.8.08s-6.44 16.23-9.34 25.1h-.1c-.2-2.86-2.54-25.1-2.54-25.1h-10.88l6.2 33.54a2.25 2.25 0 01-.22 1.72 17.76 17.76 0 01-5.56 6.2 22.34 22.34 0 01-5.87 2.9l2.87 8.75a23.42 23.42 0 0010.09-5.6c4.71-4.41 9-11.21 13.52-20.47l12.63-27zM50.91 9.93l-2.53.78a17 17 0 00-1.21-3c-1.79-3.42-4.42-5.23-7.59-5.23h-.66c-.22 0-.18-.23-.28-.33A6.67 6.67 0 0033.36 0c-4.09.12-8.17 3.08-11.48 8.33a33.4 33.4 0 00-4.6 11.94l-8.06 2.5c-2.37.75-2.45.82-2.76 3.06C6.22 27.61 0 75.63 0 75.63l51.52 8.92V9.85a2.49 2.49 0 00-.61.08zM39 13.63l-8.69 2.7a20.6 20.6 0 014.39-8.52 8.89 8.89 0 013-2.15 19.54 19.54 0 011.3 7.97zm-5.58-10.8a4.25 4.25 0 012.46.64 12.06 12.06 0 00-3.17 2.46 23.76 23.76 0 00-5.38 11.3l-7.14 2.21C21.6 12.93 27.11 3 33.43 2.83zm-8 37.48c.28 4.38 11.81 5.34 12.46 15.6.51 8.08-4.29 13.61-11.19 14a16.76 16.76 0 01-12.86-4.37l1.76-7.47s4.59 3.47 8.27 3.23A3.24 3.24 0 0027 58v-.18c-.33-5.72-9.72-5.38-10.31-14.82-.5-7.91 4.69-15.92 16.15-16.64 4.41-.28 6.67.85 6.67.85l-2.62 9.8a15 15 0 00-6.38-1.11c-5 .36-5.1 3.56-5.05 4.37zm16.27-27.52a22.23 22.23 0 00-1.24-7.45c3.11.59 4.64 4.1 5.28 6.2zm11.55 71.55L74.61 79s-9.2-62.23-9.26-62.65a.82.82 0 00-.74-.69l-6.33-.12s-3.67-3.56-5-4.91z"></path></svg><span>Partner</span></p>
-<h1 className="h h1">Fix the stops that cost your store orders.</h1>
-<p className="lede" style={{ marginTop: '28px' }}>For Shopify stores. We find where buyers leave, then fix it: product pages, upsells, checkout, trust, speed and email. One change at a time, each one measured.</p>
+<h1 className="h h1">Your store gets visitors. We find out why they don&apos;t buy.</h1>
+<p className="lede" style={{ marginTop: '28px' }}>A free written audit shows where buyers drop off on your product pages, cart and checkout. Then we fix the biggest leak first and show you the numbers before and after.</p>
 <div className="hero__actions">
 <Link className="link" href="/store-check">Not ready? Take the 1-minute store check</Link>
 </div>
 <ul className="risk">
 <li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg>Free</li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg>No call needed</li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M176.49,95.51a12,12,0,0,1,0,17l-56,56a12,12,0,0,1-17,0l-24-24a12,12,0,1,1,17-17L112,143l47.51-47.52A12,12,0,0,1,176.49,95.51ZM236,128A108,108,0,1,1,128,20,108.12,108.12,0,0,1,236,128Zm-24,0a84,84,0,1,0-84,84A84.09,84.09,0,0,0,212,128Z"></path></svg>Written report in 48 hours</li>
 </ul>
-<div className="proof" aria-label="Recent results">
-<span className="proof__head">Recent results</span>
-<div className="proof__row">
-<div><b>+18%</b><span>add-to-cart<br />Saltwave Skincare</span></div>
-<div><b>+12%</b><span>checkout completion<br />Indigo Loom</span></div>
-<div><b>+9%</b><span>mobile conversion<br />Northpeak Gear</span></div>
-</div>
-</div>
+<p className="guarantee"><b>Our promise:</b> if the audit can&apos;t find 3 fixes worth making, we tell you so, and you have lost nothing.</p>
 </div>
 <LeadForm className="panel" id="audit">
 <input type="hidden" name="type" value="audit" />
 <div className="hp" aria-hidden="true"><label htmlFor="home-hp">Leave this empty</label><input id="home-hp" name="company_website" tabIndex={-1} autoComplete="off" /></div>
-<h2 className="h">Get a free audit</h2>
-<p style={{ fontSize: '19px', lineHeight: '1.5', margin: '16px 0 28px' }}>Start with your store URL. The written audit arrives within 48 hours.</p>
+<h2 className="h">Get your free Leak Audit</h2>
+<p style={{ fontSize: '19px', lineHeight: '1.5', margin: '16px 0 28px' }}>Send your store URL. Within 48 hours you get the biggest leaks on your store, ranked, each with its fix.</p>
 <div className="fstep" data-fstep="1">
 <label className="field-label" htmlFor="u1">Store URL</label>
 <input id="u1" name="store_url" required inputMode="url" autoComplete="url" className="field" placeholder="yourstore.com" />
@@ -71,16 +64,16 @@ export default function HomePage() {
 <div className="demo__stage">
 <div className="demo__copy">
 <h2 className="h" style={{ fontSize: '56px', lineHeight: '1.02' }}>Watch one fix.</h2>
-<p className="lede" style={{ marginTop: '20px' }}>On a phone, the buy button sat under a long description. Shoppers left before they reached it.</p>
+<p className="lede" style={{ marginTop: '20px' }}>A leak we find on most stores: on a phone, the buy button sits under a long description, and shoppers leave before they reach it.</p>
 <ul className="demo__steps">
 <li data-step="0" className="is-on"><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M144,12H112A68.07,68.07,0,0,0,44,80v96a68.07,68.07,0,0,0,68,68h32a68.07,68.07,0,0,0,68-68V80A68.07,68.07,0,0,0,144,12Zm44,164a44.05,44.05,0,0,1-44,44H112a44.05,44.05,0,0,1-44-44V80a44.05,44.05,0,0,1,44-44h32a44.05,44.05,0,0,1,44,44ZM140,93V163l3.51-3.52a12,12,0,0,1,17,17l-24,24a12,12,0,0,1-17,0l-24-24a12,12,0,0,1,17-17L116,163V93l-3.51,3.52a12,12,0,0,1-17-17l24-24a12,12,0,0,1,17,0l24,24a12,12,0,0,1-17,17Z"></path></svg><span>Before: the button sits below the fold.</span></li>
 <li data-step="1"><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224.49,136.49l-72,72a12,12,0,0,1-17-17L187,140H40a12,12,0,0,1,0-24H187L135.51,64.48a12,12,0,0,1,17-17l72,72A12,12,0,0,1,224.49,136.49Z"></path></svg><span>The fix: button and delivery date move under the price.</span></li>
-<li data-step="2"><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M236,208a12,12,0,0,1-12,12H32a12,12,0,0,1-12-12V48a12,12,0,0,1,24,0v99l43.51-43.52a12,12,0,0,1,17,0L128,127l43-43H160a12,12,0,0,1,0-24h40a12,12,0,0,1,12,12v40a12,12,0,0,1-24,0V101l-51.51,51.52a12,12,0,0,1-17,0L96,129,44,181v15H224A12,12,0,0,1,236,208Z"></path></svg><span>After: add-to-cart rate up <b data-count="18">18%</b> in four weeks.</span></li>
+<li data-step="2"><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M236,208a12,12,0,0,1-12,12H32a12,12,0,0,1-12-12V48a12,12,0,0,1,24,0v99l43.51-43.52a12,12,0,0,1,17,0L128,127l43-43H160a12,12,0,0,1,0-24h40a12,12,0,0,1,12,12v40a12,12,0,0,1-24,0V101l-51.51,51.52a12,12,0,0,1-17,0L96,129,44,181v15H224A12,12,0,0,1,236,208Z"></path></svg><span>After: the buy button shows without scrolling. Then we track the add-to-cart rate.</span></li>
 </ul>
 </div>
 <figure className="phone" aria-label="Animation: the buy button moves above the fold on a phone" style={{ margin: '0' }}>
 <div className="phone__screen">
-<div className="phone__url">saltwave.in/products/sea-mineral-cleanser</div>
+<div className="phone__url">yourstore.com/products/sea-mineral-cleanser</div>
 <div className="phone__gal"><Image src={serumBottle} className="phone__img is-on" alt="Sea Mineral Cleanser bottle" /><Image src={creamJar} className="phone__img" alt="Sea Mineral Cleanser, cream texture" /><Image src={flatlay} className="phone__img" alt="Sea Mineral Cleanser with the rest of the range" /><span className="phone__dots"><i className="is-on"></i><i></i><i></i></span></div>
 <p className="phone__title">Sea Mineral Cleanser</p>
 <p className="phone__price">$24</p>
@@ -106,11 +99,11 @@ export default function HomePage() {
 <figure className="founder__photo"><Image src={divyanshPortrait} alt="Divyansh Soni, founder of Wrena Media" width="960" height="1200" /></figure>
 <div className="founder__copy">
 <h2 className="h h2">You work with Divyansh.</h2>
-<p className="lede" style={{ marginTop: '28px' }}>I'm Divyansh Soni. I build and fix Shopify stores: custom theme sections, product pages and checkout.</p>
-<p className="body" style={{ marginTop: '16px' }}>There is no account manager between us. I read your store, write your audit, build the fixes and answer your emails myself.</p>
+<p className="lede" style={{ marginTop: '28px' }}>I&apos;m Divyansh Soni. With my team, I fix Shopify stores: product pages, checkout and custom theme sections.</p>
+<p className="body" style={{ marginTop: '16px' }}>There is no account manager between us. I write your audit myself, our team builds the fixes, and I check each one on a real phone before it goes live.</p>
 <ul className="founder__facts">
 <li><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M216.49,79.52l-56-56A12,12,0,0,0,152,20H56A20,20,0,0,0,36,40V216a20,20,0,0,0,20,20H200a20,20,0,0,0,20-20V88A12,12,0,0,0,216.49,79.52ZM160,57l23,23H160ZM60,212V44h76V92a12,12,0,0,0,12,12h48V212Zm112-80a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,132Zm0,40a12,12,0,0,1-12,12H96a12,12,0,0,1,0-24h64A12,12,0,0,1,172,172Z"></path></svg><span>Writes every audit</span></li>
-<li><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M71.68,97.22,34.74,128l36.94,30.78a12,12,0,1,1-15.36,18.44l-48-40a12,12,0,0,1,0-18.44l48-40A12,12,0,0,1,71.68,97.22Zm176,21.56-48-40a12,12,0,1,0-15.36,18.44L221.26,128l-36.94,30.78a12,12,0,1,0,15.36,18.44l48-40a12,12,0,0,0,0-18.44ZM164.1,28.72a12,12,0,0,0-15.38,7.18l-64,176a12,12,0,0,0,7.18,15.37A11.79,11.79,0,0,0,96,228a12,12,0,0,0,11.28-7.9l64-176A12,12,0,0,0,164.1,28.72Z"></path></svg><span>Builds every fix inside your theme</span></li>
+<li><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M71.68,97.22,34.74,128l36.94,30.78a12,12,0,1,1-15.36,18.44l-48-40a12,12,0,0,1,0-18.44l48-40A12,12,0,0,1,71.68,97.22Zm176,21.56-48-40a12,12,0,1,0-15.36,18.44L221.26,128l-36.94,30.78a12,12,0,1,0,15.36,18.44l48-40a12,12,0,0,0,0-18.44ZM164.1,28.72a12,12,0,0,0-15.38,7.18l-64,176a12,12,0,0,0,7.18,15.37A11.79,11.79,0,0,0,96,228a12,12,0,0,0,11.28-7.9l64-176A12,12,0,0,0,164.1,28.72Z"></path></svg><span>Checks every fix before release</span></li>
 <li><svg className="ico" width="28" height="28" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,44H32A12,12,0,0,0,20,56V192a20,20,0,0,0,20,20H216a20,20,0,0,0,20-20V56A12,12,0,0,0,224,44ZM193.15,68,128,127.72,62.85,68ZM44,188V83.28l75.89,69.57a12,12,0,0,0,16.22,0L212,83.28V188Z"></path></svg><span>Replies within 24 hours</span></li>
 </ul>
 <p className="founder__sign"><b>Divyansh Soni</b><span>Founder, Wrena Media</span></p>
@@ -123,7 +116,7 @@ export default function HomePage() {
 <div className="miss">
 <div>
 <h2 className="h h2" style={{ fontSize: '72px' }}>Where orders go missing.</h2>
-<p className="lede" style={{ marginTop: '24px' }}>Most stores lose buyers before checkout. These are the stops we check first.</p>
+<p className="lede" style={{ marginTop: '24px' }}>Most stores lose buyers before checkout. These are the leaks we check first.</p>
 <div className="rows">
 <div className="row">
 <svg className="ico" width="40" height="40" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M144,12H112A68.07,68.07,0,0,0,44,80v96a68.07,68.07,0,0,0,68,68h32a68.07,68.07,0,0,0,68-68V80A68.07,68.07,0,0,0,144,12Zm44,164a44.05,44.05,0,0,1-44,44H112a44.05,44.05,0,0,1-44-44V80a44.05,44.05,0,0,1,44-44h32a44.05,44.05,0,0,1,44,44ZM140,93V163l3.51-3.52a12,12,0,0,1,17,17l-24,24a12,12,0,0,1-17,0l-24-24a12,12,0,0,1,17-17L116,163V93l-3.51,3.52a12,12,0,0,1-17-17l24-24a12,12,0,0,1,17,0l24,24a12,12,0,0,1-17,17Z"></path></svg>
@@ -221,26 +214,26 @@ export default function HomePage() {
 {/* 6. Recent work: what changed in each store */}
 <section className="sec wrap" id="recent">
 <div className="figure-row">
-<h2 className="h h2" style={{ fontSize: '72px' }}>Changes, one stop at a time.</h2>
-<p className="lede">Each project changes one stop in the store, then measures the result before the next change. Here is what changed in each one.</p>
+<h2 className="h h2" style={{ fontSize: '72px' }}>Be one of our first five stores.</h2>
+<p className="lede">We are a new studio, so we would rather earn proof than invent it. The first five stores we work with get founding terms.</p>
 </div>
 <div className="table">
-<div className="table__row"><span className="h">Product page</span><p><b>Saltwave Skincare.</b> Buy button and delivery promise moved above the fold.</p><span className="table__delta">+18%</span></div>
-<div className="table__row"><span className="h">Checkout</span><p><b>Indigo Loom.</b> Two non-essential fields removed and shipping cost shown early.</p><span className="table__delta">+12%</span></div>
-<div className="table__row"><span className="h">Theme sections</span><p><b>Northpeak Gear.</b> Review and FAQ sections rebuilt to load and read well on mobile.</p><span className="table__delta">+9%</span></div>
+<div className="table__row"><span className="h">Price</span><p><b>Founding-client pricing.</b> A lower price on your first project, agreed in writing before work starts.</p><span className="table__delta">5 spots</span></div>
+<div className="table__row"><span className="h">Guarantee</span><p><b>Fix, or the next one is free.</b> We agree the number a fix should move. If it does not move, your next fix costs nothing.</p><span className="table__delta">Free</span></div>
+<div className="table__row"><span className="h">Proof</span><p><b>Your numbers, shared only with your OK.</b> In return, we publish your before-and-after as a case study, and you approve every word first.</p><span className="table__delta">You approve</span></div>
 </div>
-<p className="caption">Each figure compares four weeks before and after release. <Link href="/work/saltwave-skincare">Read the Saltwave case study</Link></p>
+<p className="caption">Founding terms close once five stores have signed. <Link href="/work">See our store teardowns</Link></p>
 </section>
 {/* 7. Statement and one fix, shown */}
 <section className="sec wrap">
 <div className="case">
 <div className="case__quote">
 <blockquote>Every change is tested on mobile before it goes live, and nothing ships without a before-and-after number.</blockquote>
-<Link className="link" href="/work" style={{ marginTop: '40px' }}>See all the work</Link>
+<Link className="link" href="/work" style={{ marginTop: '40px' }}>See our store teardowns</Link>
 </div>
 <div className="case__card">
 <p className="h" style={{ fontSize: '28px' }}>What a checkout fix looks like</p>
-<p style={{ fontSize: '19px', lineHeight: '1.5', marginTop: '16px' }}>Indigo Loom asked for a company name and a second phone number. Both went, and shipping moved into the cart.</p>
+<p style={{ fontSize: '19px', lineHeight: '1.5', marginTop: '16px' }}>A checkout leak we see a lot: a company name field and a second phone number. Both can go, and the shipping cost moves into the cart.</p>
 <div className="mini">
 <span className="mini__row mini__row--gone">Company name</span>
 <span className="mini__row">Email</span>
@@ -254,7 +247,7 @@ export default function HomePage() {
 {/* 7b. Objections: pick your reason */}
 <section className="sec wrap" id="reasons">
 <div className="why-head">
-<h2 className="h h2">Not ready yet? Pick your reason.</h2>
+<h2 className="h h2">Not ready yet? What&apos;s stopping you?</h2>
 <p className="lede">Most store owners have one. Each answer is short, and none of them ends in a sales call.</p>
 </div>
 <PickReason className="why">
@@ -297,7 +290,7 @@ export default function HomePage() {
 <div className="why__panel" role="tabpanel" id="why-trust" aria-labelledby="tab-trust" hidden>
 <div className="receipt">
 <div className="receipt__head"><Image src={divyanshFace} alt="" width="400" height="400" /><div><b>In writing, before you pay</b><span>Divyansh Soni, Wrena Media</span></div></div>
-<ul><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>You talk to the person who builds it.</span><Link href="/about">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Fixed scope and price, agreed before work starts.</span><Link href="/terms">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Full refund if you cancel before work starts.</span><Link href="/refunds">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Bugs in what we built fixed free for 30 days.</span><Link href="/refunds">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Every change measured. Anything that hurts sales is rolled back.</span><Link href="/services">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>The code is yours once the invoice is paid.</span><Link href="/terms">Read it</Link></li></ul>
+<ul><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>You talk to the person who leads the work.</span><Link href="/about">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Fixed scope and price, agreed before work starts.</span><Link href="/terms">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>If a fix does not move the number we agreed, the next fix is free.</span><Link href="/terms">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Full refund if you cancel before work starts.</span><Link href="/refunds">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Bugs in what we built fixed free for 30 days.</span><Link href="/refunds">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>Every change measured. Anything that hurts sales is rolled back.</span><Link href="/services">Read it</Link></li><li><svg className="ico" width="22" height="22" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M232.49,80.49l-128,128a12,12,0,0,1-17,0l-56-56a12,12,0,1,1,17-17L96,183,215.51,63.51a12,12,0,0,1,17,17Z"></path></svg><span>The code is yours once the invoice is paid.</span><Link href="/terms">Read it</Link></li></ul>
 <p className="spartner"><svg className="spartner__logo" role="img" aria-label="Shopify" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 304.2 86.75"><path d="M105.18 48.2c-2.62-1.42-4-2.61-4-4.26 0-2.09 1.86-3.43 4.78-3.43a17.13 17.13 0 016.42 1.42l2.39-7.32s-2.2-1.72-8.66-1.72c-9 0-15.24 5.15-15.24 12.4 0 4.11 2.91 7.25 6.79 9.49 3.14 1.79 4.26 3.06 4.26 4.93s-1.57 3.51-4.48 3.51A20.09 20.09 0 0189 61l-2.54 7.3a19.42 19.42 0 0010.16 2.54c9.26 0 15.91-4.56 15.91-12.78.04-4.4-3.32-7.54-7.35-9.86zm36.9-15.39c-4.56 0-8.14 2.17-10.91 5.46l-.15-.08 4-20.69h-10.35l-10 52.67H125l3.44-18c1.34-6.8 4.86-11 8.14-11 2.32 0 3.22 1.57 3.22 3.81a23.27 23.27 0 01-.45 4.56l-3.89 20.62h10.31l4-21.29a39 39 0 00.74-6.73c.01-5.82-3.05-9.33-8.43-9.33zm31.75 0c-12.4 0-20.62 11.21-20.62 23.69 0 8 4.93 14.41 14.2 14.41 12.17 0 20.39-10.9 20.39-23.68 0-7.39-4.33-14.42-13.97-14.42zM168.75 63c-3.51 0-5-3-5-6.73 0-5.9 3.06-15.54 8.66-15.54 3.66 0 4.86 3.14 4.86 6.2 0 6.35-3.06 16.07-8.52 16.07zm45.42-30.19c-6.95 0-10.9 6.13-10.9 6.13h-.15l.6-5.53h-9.12c-.45 3.74-1.27 9.41-2.09 13.67l-7.17 37.73h10.31l2.84-15.24h.22a12 12 0 006 1.34c12.1 0 20-12.4 20-24.95.07-6.96-2.99-13.15-10.54-13.15zm-9.86 30.33a6.58 6.58 0 01-4.25-1.49l1.71-9.65c1.2-6.42 4.56-10.68 8.15-10.68 3.13 0 4.11 2.91 4.11 5.68 0 6.65-4 16.13-9.72 16.13zM239.5 18a5.88 5.88 0 00-5.9 5.86V24c0 3.06 1.94 5.15 4.86 5.15h.15a5.82 5.82 0 006-5.58v-.42A4.91 4.91 0 00240 18zm-14.42 52.17h10.31l7.03-36.54h-10.39l-6.95 36.54zm43.56-36.61h-7.18l.38-1.72c.6-3.51 2.69-6.65 6.12-6.65a10.49 10.49 0 013.29.53l2-8.07a13.54 13.54 0 00-5.6-.9 15.29 15.29 0 00-10.09 3.44c-3.51 3-5.15 7.32-6 11.65l-.3 1.72h-4.78L245 41.33h4.78l-5.45 28.84h10.31l5.45-28.84h7.1zm24.8.08s-6.44 16.23-9.34 25.1h-.1c-.2-2.86-2.54-25.1-2.54-25.1h-10.88l6.2 33.54a2.25 2.25 0 01-.22 1.72 17.76 17.76 0 01-5.56 6.2 22.34 22.34 0 01-5.87 2.9l2.87 8.75a23.42 23.42 0 0010.09-5.6c4.71-4.41 9-11.21 13.52-20.47l12.63-27zM50.91 9.93l-2.53.78a17 17 0 00-1.21-3c-1.79-3.42-4.42-5.23-7.59-5.23h-.66c-.22 0-.18-.23-.28-.33A6.67 6.67 0 0033.36 0c-4.09.12-8.17 3.08-11.48 8.33a33.4 33.4 0 00-4.6 11.94l-8.06 2.5c-2.37.75-2.45.82-2.76 3.06C6.22 27.61 0 75.63 0 75.63l51.52 8.92V9.85a2.49 2.49 0 00-.61.08zM39 13.63l-8.69 2.7a20.6 20.6 0 014.39-8.52 8.89 8.89 0 013-2.15 19.54 19.54 0 011.3 7.97zm-5.58-10.8a4.25 4.25 0 012.46.64 12.06 12.06 0 00-3.17 2.46 23.76 23.76 0 00-5.38 11.3l-7.14 2.21C21.6 12.93 27.11 3 33.43 2.83zm-8 37.48c.28 4.38 11.81 5.34 12.46 15.6.51 8.08-4.29 13.61-11.19 14a16.76 16.76 0 01-12.86-4.37l1.76-7.47s4.59 3.47 8.27 3.23A3.24 3.24 0 0027 58v-.18c-.33-5.72-9.72-5.38-10.31-14.82-.5-7.91 4.69-15.92 16.15-16.64 4.41-.28 6.67.85 6.67.85l-2.62 9.8a15 15 0 00-6.38-1.11c-5 .36-5.1 3.56-5.05 4.37zm16.27-27.52a22.23 22.23 0 00-1.24-7.45c3.11.59 4.64 4.1 5.28 6.2zm11.55 71.55L74.61 79s-9.2-62.23-9.26-62.65a.82.82 0 00-.74-.69l-6.33-.12s-3.67-3.56-5-4.91z"></path></svg><span>Partner</span></p>
 </div>
 </div>
@@ -323,6 +316,7 @@ export default function HomePage() {
 </div>
 <div className="faq">
 <details open><summary>What do you need from me?</summary><p>Only your store URL and an email address. The audit works from your public store, so no logins or access are needed.</p></details>
+<details><summary>What if the audit finds nothing?</summary><p>Then we say so in writing, and you have lost nothing. We would rather tell you the store is in good shape than sell you work it does not need.</p></details>
 <details><summary>Do you need my Shopify login?</summary><p>Not for the audit. Once a fix is agreed, a collaborator account is enough, and you can remove it any time.</p></details>
 <details><summary>Will my apps or tracking break?</summary><p>Changes are built on a copy of your theme and checked with your apps and tracking, such as Meta Pixel and Google Analytics, before anything goes live. The live store only changes once you approve.</p></details>
 <details><summary>How long does a fix take?</summary><p>Most single fixes go live within a week of approval. The result is measured over the four weeks after.</p></details>
@@ -333,7 +327,7 @@ export default function HomePage() {
 </div>
 </section>
 
-      <Closing title={<>Send your store URL. The written audit arrives in <span>48 hours.</span></>}>No call is needed. The audit names the stops on your store and ranks them.</Closing>
+      <Closing title={<>Send your store URL. The written audit arrives in <span>48 hours.</span></>}>No call is needed. The audit names the leaks on your store and ranks them by the orders they cost.</Closing>
     </div>
   );
 }

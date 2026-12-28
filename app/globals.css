@@ -172,3 +172,5 @@ body{overflow-x:clip}
 .btn{white-space:nowrap}
 code,kbd,samp,pre{font-variant-numeric:slashed-zero}
 blockquote,.hang{hanging-punctuation:first last}
+.guarantee{margin-top:28px;max-width:640px;padding:16px 20px;border:1px solid var(--line);border-radius:12px;font-size:17px;line-height:1.5}
+.guarantee b{font-weight:800}
