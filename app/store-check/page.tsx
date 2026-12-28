@@ -27,12 +27,12 @@ export default function StoreCheckPage() {
 <h2 className="h" style={{ fontSize: '40px' }}>Want it checked properly?</h2>
 <p className="body" style={{ margin: '12px 0 28px' }}>The free audit checks your actual store and ranks every stop it finds. Your quiz answers are sent with it.</p>
 <div className="fstep" data-fstep="1">
-<label className="field-label" htmlFor="a2">Store URL</label><input id="a2" name="store_url" required className="field" placeholder="yourstore.com" />
+<label className="field-label" htmlFor="a2">Store URL</label><input id="a2" name="store_url" required inputMode="url" autoComplete="url" className="field" placeholder="yourstore.com" />
 <button className="btn btn--ink btn--block fstep__next" type="submit" style={{ marginTop: '8px' }}>Check my store</button>
 </div>
 <div className="fstep" data-fstep="2">
 <p className="fstep__got">Audit for <b data-echo="store_url">your store</b></p>
-<label className="field-label" htmlFor="a1">Work email</label><input id="a1" name="email" className="field" type="email" placeholder="you@yourstore.com" />
+<label className="field-label" htmlFor="a1">Work email</label><input id="a1" name="email" autoComplete="email" className="field" type="email" placeholder="you@yourstore.com" />
 <label className="field-label" htmlFor="a4">What worries you most? <span className="opt">Optional</span></label>
 <select id="a4" name="worry" className="field"><option>Choose one</option><option>Few visitors buy</option><option>Carts left at checkout</option><option>Orders are too small</option><option>Store looks cheaper than the product</option><option>Not sure</option></select>
 <input type="hidden" name="quiz" value="" />

@@ -30,7 +30,6 @@ export default function HomePage() {
 <h1 className="h h1">Fix the stops that cost your store orders.</h1>
 <p className="lede" style={{ marginTop: '28px' }}>For Shopify stores. We find where buyers leave, then fix it: product pages, upsells, checkout, trust, speed and email. One change at a time, each one measured.</p>
 <div className="hero__actions">
-<a className="btn" href="#audit">Get a free audit</a>
 <Link className="link" href="/store-check">Not ready? Take the 1-minute store check</Link>
 </div>
 <ul className="risk">
@@ -52,13 +51,13 @@ export default function HomePage() {
 <p style={{ fontSize: '19px', lineHeight: '1.5', margin: '16px 0 28px' }}>Start with your store URL. The written audit arrives within 48 hours.</p>
 <div className="fstep" data-fstep="1">
 <label className="field-label" htmlFor="u1">Store URL</label>
-<input id="u1" name="store_url" required inputMode="url" className="field" placeholder="yourstore.com" />
+<input id="u1" name="store_url" required inputMode="url" autoComplete="url" className="field" placeholder="yourstore.com" />
 <button className="btn btn--ink btn--block fstep__next" type="submit" style={{ marginTop: '8px' }}>Find my lost orders</button>
 </div>
 <div className="fstep" data-fstep="2">
 <p className="fstep__got">Audit for <b data-echo="store_url">your store</b></p>
 <label className="field-label" htmlFor="u2">Work email</label>
-<input id="u2" name="email" className="field" type="email" placeholder="you@yourstore.com" />
+<input id="u2" name="email" autoComplete="email" className="field" type="email" placeholder="you@yourstore.com" />
 <label className="field-label" htmlFor="u4">What worries you most? <span className="opt">Optional</span></label>
 <select id="u4" name="worry" className="field"><option>Choose one</option><option>Few visitors buy</option><option>Carts left at checkout</option><option>Orders are too small</option><option>Store looks cheaper than the product</option><option>Not sure</option></select>
 <input type="hidden" name="quiz" value="" />

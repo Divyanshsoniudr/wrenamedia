@@ -38,7 +38,7 @@ export default function ContactPage() {
 <p className="body" style={{ margin: '12px 0 32px' }}>You get a reply within 24 hours at the address you enter.</p>
 <label className="field-label" htmlFor="c1">Name</label><input id="c1" name="name" required className="field" autoComplete="name" />
 <label className="field-label" htmlFor="c2">Work email</label><input id="c2" name="email" required className="field" type="email" autoComplete="email" placeholder="you@yourstore.com" />
-<label className="field-label" htmlFor="c3">Store URL</label><input id="c3" name="store_url" className="field" placeholder="yourstore.com" />
+<label className="field-label" htmlFor="c3">Store URL</label><input id="c3" name="store_url" inputMode="url" autoComplete="url" className="field" placeholder="yourstore.com" />
 <label className="field-label" htmlFor="c4">What do you need</label>
 <select id="c4" name="need" className="field"><option>Choose one</option><option>Conversion audit</option><option>Theme or section work</option><option>Product page or checkout work</option><option>Something else</option></select>
 <label className="field-label" htmlFor="c5">Message</label><textarea id="c5" name="message" required className="field"></textarea>
